@@ -11,8 +11,8 @@ locals {
     name = "tempo"
 
     helm_chart_name    = "tempo-distributed"
-    helm_chart_version = "1.6.14"
-    helm_repo_url      = "https://grafana.github.io/helm-charts"
+    helm_chart_version = "2.26.2" # 2.10.7
+    helm_repo_url      = "https://grafana-community.github.io/helm-charts"
   }
 
   addon_irsa = {
